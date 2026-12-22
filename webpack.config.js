@@ -28,13 +28,14 @@ module.exports = {
       },
       {
         test: /\.(png|jpg)$/,
-        loader: 'url-loader'
+        type: 'asset/inline'
       }
     ]
   },
   mode: 'development',
   devServer: {
-    inline: true
+    host: '127.0.0.1',
+    static: { directory: __dirname }
   },
   devtool: "source-map"
 }
